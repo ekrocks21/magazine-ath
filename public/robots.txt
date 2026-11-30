@@ -1,4 +1,48 @@
 User-agent: *
 Allow: /
 
+# Answer engines and model training crawlers, allowed deliberately. The
+# wildcard above already permits them; naming them is what makes this a
+# decision rather than an oversight, and gives one place to reverse it.
+#
+# NOTE: this hostname is proxied through Cloudflare, and Cloudflare's
+# managed robots.txt is prepended to this file at the edge. That block
+# currently sends Disallow to ClaudeBot, GPTBot, Google-Extended,
+# Applebot-Extended and CCBot, and sets Content-Signal: ai-train=no, so
+# what a crawler is served is the opposite of what is written below
+# until the managed block is turned off in the Cloudflare dashboard.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
 Sitemap: https://magazine.abovethehook.com/sitemap-index.xml
+LLMs: https://magazine.abovethehook.com/llms.txt

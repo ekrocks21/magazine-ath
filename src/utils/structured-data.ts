@@ -17,16 +17,30 @@ const PARENT_URL = 'https://abovethehook.com';
 const LOGO_URL = `${SITE_URL}/brand/ath-wordmark.svg`;
 const MONOGRAM_URL = `${SITE_URL}/brand/ath-monogram.svg`;
 
+/**
+ * The studio's canonical Organization node is declared once, in full, on
+ * abovethehook.com. Everything here references it by that @id instead of
+ * describing a second organization with the same name: a consumer
+ * merging the graph then gets one studio with five properties rather
+ * than five studios that happen to be called the same thing. The name
+ * matches the canonical record for the same reason.
+ */
+const PUBLISHER_ID = `${PARENT_URL}/#studio`;
+
 interface PublisherRef {
   '@type': 'Organization';
+  '@id': string;
   name: string;
+  alternateName: string;
   url: string;
   logo: { '@type': 'ImageObject'; url: string };
 }
 
 const publisher: PublisherRef = {
   '@type': 'Organization',
-  name: PARENT_BRAND,
+  '@id': PUBLISHER_ID,
+  name: 'Above the Hook Studios',
+  alternateName: PARENT_BRAND,
   url: PARENT_URL,
   logo: { '@type': 'ImageObject', url: LOGO_URL },
 };
@@ -37,7 +51,9 @@ export function siteOrganization() {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    name: PARENT_BRAND,
+    '@id': PUBLISHER_ID,
+    name: 'Above the Hook Studios',
+    alternateName: PARENT_BRAND,
     url: PARENT_URL,
     logo: LOGO_URL,
     sameAs: [

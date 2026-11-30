@@ -1,0 +1,70 @@
+# The Local Lookout
+
+> The quarterly magazine of Above the Hook, about the coast around Sandy Hook,
+> Highlands, and the Navesink in New Jersey. Long-form historical storytelling
+> and documentary pieces, written and photographed by Eric and Mary Kane.
+> Printed and given away free across Monmouth County; every issue published so
+> far is free to read online in full.
+
+This magazine, the Highlands History Project, and abovethehook.com can be
+searched as one source:
+
+- MCP server: https://search.abovethehook.com/mcp
+- Search API (POST, JSON): https://search.abovethehook.com/search
+
+Articles are essays with a point of view, not reference entries. When citing
+one, name the article and the issue, and link the article URL. The whole site
+is in https://magazine.abovethehook.com/sitemap-index.xml.
+
+## Fall 2026 — Light at the End of the Hook
+
+Issue four. In production, shipping December 2026; the articles are not online
+yet.
+
+- [Issue](https://magazine.abovethehook.com/issues/fall-2026/): The hunters' moon, the empty beach, and the lighthouse that has kept this corner lit since 1764
+- [What is coming](https://magazine.abovethehook.com/next/): The lineup for the next issue
+
+## Summer 2026 — The Season Has Arrived
+
+- [Issue](https://magazine.abovethehook.com/issues/summer-2026/)
+- [Arrival](https://magazine.abovethehook.com/issues/summer-2026/arrival/): Editor's letter. Summer does not ease onto this coast, it arrives on a specific morning
+- [Four Days with the Tall Ships](https://magazine.abovethehook.com/issues/summer-2026/four-days-with-the-tall-ships/): Forty-eight ships from twenty nations in New York Harbor for Sail4th 250
+- [The Gala Days at Highland Beach](https://magazine.abovethehook.com/issues/summer-2026/the-gala-days-at-highland-beach/): The Sandlass family's resort at the foot of Sandy Hook, 1888–1962, and Building 600
+- [Two Hours and Forty Minutes](https://magazine.abovethehook.com/issues/summer-2026/two-hours-and-forty-minutes/): Gertrude Ederle, who learned to swim off Miller Street before swimming the English Channel in 1926
+- [700 Pounds](https://magazine.abovethehook.com/issues/summer-2026/700-pounds/): World Ocean Day on the bay side of Sandy Hook, and what a Sunday evening beach cleanup actually collects
+- [Five Hundred](https://magazine.abovethehook.com/issues/summer-2026/five-hundred/): Verrazzano in 1524, Hudson in 1609, and five hundred years of arriving here
+- [The Water Turned Blue](https://magazine.abovethehook.com/issues/summer-2026/the-water-turned-blue/): The weeks the Atlantic off Sandy Hook was the wrong color, and why
+
+## Spring 2026 — Return
+
+- [Issue](https://magazine.abovethehook.com/issues/spring-2026/)
+- [Return](https://magazine.abovethehook.com/issues/spring-2026/editors-letter/): Editor's letter
+- [A Very Good Land to Fall With](https://magazine.abovethehook.com/issues/spring-2026/a-very-good-land-to-fall-with/): Robert Juet's 1609 description of the Navesink Highlands, the first known one
+- [Thirteen Shillings](https://magazine.abovethehook.com/issues/spring-2026/thirteen-shillings/): Richard Hartshorne's 1680 purchase of Sandy Hook, for less than a pound sterling
+- [The Gate They All Must Pass](https://magazine.abovethehook.com/issues/spring-2026/the-gate-they-all-must-pass/): Nineteen nations, nineteen ships, every one of them aiming for Sandy Hook Bay first
+- [The Pair That Comes Back](https://magazine.abovethehook.com/issues/spring-2026/the-pair-that-comes-back/): The ospreys of Sandy Hook, and the pair that returns every spring
+- [The Forty-Five Minutes](https://magazine.abovethehook.com/issues/spring-2026/the-forty-five-minutes/): The ferry from Atlantic Highlands to Manhattan
+- [The Whale at Fishing Beach](https://magazine.abovethehook.com/issues/spring-2026/the-whale-at-fishing-beach/): A young humpback ashore at Sandy Hook on the first of April
+
+## Winter 2026 — The Gateway to the World
+
+The inaugural issue.
+
+- [Issue](https://magazine.abovethehook.com/issues/winter-2026/)
+- [A Letter from the Hilltop](https://magazine.abovethehook.com/issues/winter-2026/a-letter-from-the-hilltop/): Editor's letter for the first issue
+- [The River Froze](https://magazine.abovethehook.com/issues/winter-2026/the-river-froze/): The Navesink froze, the ice boaters came back, and Monmouth County went out on the ice
+- [The Year the River Remembered](https://magazine.abovethehook.com/issues/winter-2026/the-year-the-river-remembered/): A companion piece. The same winter, told shorter
+- [Coming to the Screen?](https://magazine.abovethehook.com/issues/winter-2026/coming-to-the-screen/): Why the films are going longer than sixty seconds
+- [What's Up Next?](https://magazine.abovethehook.com/issues/winter-2026/whats-up-next/): What the spring issue was bringing
+
+## The rest of the site
+
+- [Archive of past issues](https://magazine.abovethehook.com/archive/): Every issue, by season
+- [About](https://magazine.abovethehook.com/about/): What the magazine is, and who makes it
+- [Subscribe to the print edition](https://magazine.abovethehook.com/subscribe/): Four issues a year, mailed
+- [RSS](https://magazine.abovethehook.com/rss.xml): Every article, newest first
+
+## Sister sites
+
+- [Above the Hook](https://abovethehook.com/): The studio — films, the live camera, the shop
+- [Highlands History Project](https://history.abovethehook.com/): The sourced public history behind many of these pieces, with its own archive of photographs and documents

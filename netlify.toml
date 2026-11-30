@@ -37,3 +37,15 @@
   to = "/issues/spring-2026/the-whale-at-fishing-beach/"
   status = 301
   force = true
+
+# @astrojs/sitemap emits /sitemap-index.xml and /sitemap-0.xml, not
+# /sitemap.xml. robots.txt names the real file, but /sitemap.xml is what
+# a person checking by hand types and what several crawlers probe before
+# reading robots.txt at all — and it was a 404 here, which reads as "this
+# site has no sitemap". Point it at the index rather than duplicating the
+# file, so there is still one source.
+[[redirects]]
+  from = "/sitemap.xml"
+  to = "/sitemap-index.xml"
+  status = 301
+  force = true

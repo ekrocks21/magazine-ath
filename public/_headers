@@ -25,3 +25,16 @@
 # OG images are static once generated
 /og/*
   Cache-Control: public, max-age=86400
+
+# Three standalone HTML files live under public/ as working references:
+# the illustration thumbnail libraries and the cross-property masthead
+# snippet. They are not pages of the magazine, they are not in the
+# sitemap, and nothing links to them — but they are served, and a crawler
+# that finds one indexes a page of raw asset grid as if it were editorial.
+# Keep them out of the index. The masthead snippet keeps its CORS header
+# above; this only adds the robots directive.
+/illustrations/*.html
+  X-Robots-Tag: noindex, nofollow
+
+/brand/*.html
+  X-Robots-Tag: noindex, nofollow
