@@ -42,7 +42,7 @@ const { title: issueTitle, cover_image, cover_image_alt } = current.data;
 
 <BareLayout
   title="Subscribe — The Local Lookout"
-  description={`Buy ${issueTitle} on its own, or subscribe for four printed issues a year, mailed from Highlands.`}
+  description={`Buy the current issue on its own, or subscribe for four printed issues a year, mailed from Highlands.`}
   ogImage="/og/default.png"
 >
   <FilmBackdrop film={BAY_AT_LAST_LIGHT} />
@@ -73,7 +73,7 @@ const { title: issueTitle, cover_image, cover_image_alt } = current.data;
           )
         }
         <p class="card__kicker">Issue {issueNumber} · Out now</p>
-        <h1 class="card__title">{issueTitle}</h1>
+        <h1 class="card__title">The Current Issue</h1>
         <p class="card__lede">
           The printed magazine, mailed from Highlands. This issue is free
           to read online — subscribing brings the object, and everything
@@ -91,8 +91,8 @@ const { title: issueTitle, cover_image, cover_image_alt } = current.data;
                 <span class="opt__price">{SUBSCRIPTION_PRICE.amount}<span class="opt__unit">{SUBSCRIPTION_PRICE.unit}</span></span>
               </span>
               <span class="opt__desc">
-                Four printed issues a year, starting with {issueTitle},
-                and the run of back issues — at the founding rate, for
+                Four printed issues a year, starting with the current
+                issue, and the run of back issues — at the founding rate, for
                 as long as you hold it. Cancel anytime.
               </span>
             </span>
@@ -106,7 +106,7 @@ const { title: issueTitle, cover_image, cover_image_alt } = current.data;
                 <span class="opt__name">Just this issue</span>
                 <span class="opt__price">{ISSUE_PRICE}<span class="opt__unit">once</span></span>
               </span>
-              <span class="opt__desc">{issueTitle} on its own, mailed to you.</span>
+              <span class="opt__desc">The current issue on its own, mailed to you.</span>
             </span>
           </label>
 
